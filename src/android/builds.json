@@ -252,5 +252,19 @@
     "versionCode": 358114,
     "releasedAt": "2026-12-11",
     "sizeMb": 236.8
+  },
+  {
+    "version": "360.0",
+    "channel": "alpha",
+    "versionCode": 360200,
+    "releasedAt": "2026-12-13",
+    "sizeMb": 224.7
+  },
+  {
+    "version": "359.13",
+    "channel": "beta",
+    "versionCode": 359113,
+    "releasedAt": "2026-12-13",
+    "sizeMb": 224.7
   }
 ]
